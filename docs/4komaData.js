@@ -3721,5 +3721,13 @@ pageData =
       "https://mo-4koma.iranika.info/4koma/ja/sp.jpg"
     ],
     "Index": 405
+  },
+  {
+    "Title": "悩み",
+    "ImagesUrl": [
+      "https://mo-4koma.iranika.info/4koma/ja/406-1.jpg",
+      "https://mo-4koma.iranika.info/4koma/ja/sp.jpg"
+    ],
+    "Index": 406
   }
 ]
