@@ -3727,6 +3727,7 @@ pageData =
     "ImagesUrl": [
       "https://mo-4koma.iranika.info/4koma/ja/406-1.jpg",
       "https://mo-4koma.iranika.info/4koma/ja/406-2.jpg",
+      "https://mo-4koma.iranika.info/4koma/ja/406-3.jpg",
       "https://mo-4koma.iranika.info/4koma/ja/sp.jpg"
     ],
     "Index": 406
